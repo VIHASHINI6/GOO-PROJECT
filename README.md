@@ -3,7 +3,7 @@
 > **Version:** 1.0.0 (Full Stack Implementation + Multi-Agent AI)  
 > **Status:** 🟢 Live / Production-Ready
 
----
+
 
 ## 📌 WHAT IS GOO?
 
@@ -18,7 +18,7 @@ GOO is an **end-to-end, AI-driven, gamified agritech ecosystem**. It transforms 
 
 > **Goal:** Convert farming into measurable, competitive, sustainable, and profitable behavior while ensuring farmers get paid fairly.
 
----
+
 
 ## 🧑‍🤝‍🧑 USER ROLES
 
@@ -30,7 +30,7 @@ GOO is an **end-to-end, AI-driven, gamified agritech ecosystem**. It transforms 
 | 🛠 **Admin** | Controls platform, manages users, detects fraud via dashboard |
 | 🌍 **GRC (Green Revolution Club)** | Elite verified farmers, community validators |
 
----
+
 
 ## 🗂️ PROJECT STRUCTURE
 
@@ -80,9 +80,8 @@ E:\GOO\
         │
         └── jobs\                    ← Background cron jobs (APScheduler)
             └── scheduler.py, score_decay_job.py, mission_job.py, leaderboard_job.py
-```
 
----
+
 
 ## ⚙️ TECH STACK
 
@@ -99,7 +98,6 @@ E:\GOO\
 | **IoT / Hardware** | ESP32 Microcontrollers, Capacitive Soil Moisture Sensors, C++ |
 | **Scheduler & Validation** | APScheduler, Pydantic v2 |
 
----
 
 ## 🔌 API ENDPOINTS
 
@@ -134,7 +132,7 @@ Interactive Docs: `http://localhost:8001/docs`
 
 *(Note: Additional comprehensive endpoints exist for `/ai`, `/marketplace`, `/social`, `/admin`, `/missions`, `/leaderboard`, etc.)*
 
----
+
 
 ## 📋 BUILD PHASES & ROADMAP
 
@@ -204,7 +202,7 @@ Interactive Docs: `http://localhost:8001/docs`
 - [x] Automated IoT (ESP32) webhooks triggering notifications and smart actions.
 - [x] Computer Vision Gatekeeper via YOLOv8 model for plant disease diagnostics.
 
----
+
 
 ## 🎮 GAMIFICATION LOGIC
 
@@ -228,7 +226,7 @@ LOSSES:
   Proof Rejected          → -15 pts
 
 LIMITS: min=0, max=10,000
-```
+
 
 ### Score Tiers
 ```text
@@ -236,7 +234,7 @@ LIMITS: min=0, max=10,000
 🌾 Intermediate  → 501 – 1500
 🌍 Advanced      → 1501 – 3000
 ⭐ Expert        → 3001+
-```
+
 
 ### Default Badges
 | Badge | Condition |
@@ -251,7 +249,6 @@ LIMITS: min=0, max=10,000
 | 🎯 Mission Starter | 10 missions done |
 | 💪 Mission Pro | 50 missions done |
 
----
 
 ## ⏰ CRON JOBS (Background Tasks)
 
@@ -262,7 +259,6 @@ LIMITS: min=0, max=10,000
 | Score Decay | Every night 2am | Applies inactivity penalty to inactive farmers |
 | Leaderboard Refresh | Every 6 hours | Rebuilds and caches top-100 national leaderboard |
 
----
 
 ## 🗄️ DATABASE COLLECTIONS (MongoDB)
 
@@ -291,7 +287,6 @@ LIMITS: min=0, max=10,000
 | `grc_members` | Green Revolution Club members |
 | `refresh_tokens` | JWT refresh token storage |
 
----
 
 ## 🚀 HOW TO RUN
 
@@ -319,7 +314,7 @@ npm install
 
 # 2. Run the dev server
 npm run dev
-```
+
 
 ### Server URLs
 | URL | Description |
@@ -328,7 +323,7 @@ npm run dev
 | `http://localhost:8001/docs` | Swagger UI (interactive API docs) |
 | `http://localhost:5173` | Frontend React App |
 
----
+
 
 ## 📝 CHANGE LOG
 
@@ -362,7 +357,7 @@ npm run dev
 - ✅ 4 background cron jobs via APScheduler
 - ✅ GPS Haversine utility for proof validation
 
----
+
 
 ## 🔮 FUTURE FEATURES (Ideas — Not Planned Yet)
 
@@ -374,7 +369,6 @@ npm run dev
 - 📡 Offline mode with local sync
 - 🤝 NGO / Government partnership portal
 
----
 
 > 💡 **Note:** This README is the single source of truth for the GOO project.  
 > It is continually updated as the platform evolves.
